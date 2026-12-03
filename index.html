@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEFL iBT Reading Practice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><span id="mod">TOEFL iBT Reading Practice</span><span id="timer"></span></header>
+<main>
+  <section id="start">
+    <h1>Reading Section</h1>
+    <p>This section has two modules, and each module has its own timer. You may review and revise your answers in a module as long as time remains. Once you continue to the next module, you cannot return to the previous one.</p>
+    <table>
+      <tr><th>Module</th><th>Tasks</th><th>Questions</th><th>Time</th></tr>
+      <tr><td>Module 1</td><td>Complete the Words, Daily Life Texts, Academic Passages</td><td>35</td><td>about <span id="t1"></span> minutes</td></tr>
+      <tr><td>Module 2</td><td>Complete the Words, Academic Passage</td><td>15</td><td>about <span id="t2"></span> minutes</td></tr>
+    </table>
+    <label>Your name <input id="name" placeholder="e.g. Alex Kim" autocomplete="off"></label>
+    <label>Class <input id="cls" placeholder="e.g. TOEFL 3A" autocomplete="off"></label>
+    <button id="go">Begin Test</button>
+    <p id="err" class="msg"></p>
+  </section>
+  <section id="intro" hidden>
+    <h1 id="introH"></h1>
+    <p id="introNote" class="msg"></p>
+    <p id="introP"></p>
+    <ul id="introL"></ul>
+    <button id="begin">Begin module</button>
+  </section>
+  <section id="test" hidden>
+    <div id="body"></div>
+    <nav><button id="back">Back</button><span id="pos"></span><button id="next">Next</button></nav>
+  </section>
+  <section id="done" hidden>
+    <h1 id="doneH"></h1><p id="doneP"></p>
+    <button id="retry" hidden>Try again</button>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
